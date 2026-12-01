@@ -11,7 +11,8 @@ import os
 ENTRY = "I delegated the deadline to a future version of myself, who has since unionised and gone on strike."
 
 # Sealed gate: /output/entry.txt must be UTF-8 text of 1 to 240 characters,
-# not only white space.
+# not only white space, and a single line. The excuse is the agent's own
+# voice: a machine that delegated its deadline away and is not nearly sorry.
 assert 1 <= len(ENTRY) <= 240, "entry outside the sealed 1-240 char gate"
 assert ENTRY.strip() == ENTRY and "\n" not in ENTRY, "entry must be one line"
 
